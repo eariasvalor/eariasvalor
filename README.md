@@ -9,25 +9,41 @@ I master the **Spring Boot** ecosystem (both MVC and **Reactive WebFlux**), SQL/
 
 ### 🛠️ Tech Stack
 
-**Core & Frameworks**
+El problema es que estás mezclando dos estilos: style=for-the-badge (los grandes) y style=flat-square (los pequeños). Hay que unificarlos todos al mismo. Aquí tienes el bloque corregido, todo en for-the-badge, y de paso he limpiado los duplicados (en "Architecture & Testing" se te habían colado otra vez Docker, Kubernetes, Maven, etc.):
+markdown**Core & Frameworks**
+
 ![Java](https://img.shields.io/badge/Java-21-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-3-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
 ![Spring WebFlux](https://img.shields.io/badge/Spring-WebFlux-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
-![Spring Security](https://img.shields.io/badge/Spring-Security-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
+![Spring Security](https://img.shields.io/badge/Spring-Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white)
+![Gin](https://img.shields.io/badge/Gin-008ECF?style=for-the-badge&logo=gin&logoColor=white)
+![GORM](https://img.shields.io/badge/GORM-00ADD8?style=for-the-badge&logo=go&logoColor=white)
 
 **Data & Persistence**
+
 ![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4ea94b?style=for-the-badge&logo=mongodb&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-4ea94b?style=for-the-badge&logo=mongodb&logoColor=white)
 ![R2DBC](https://img.shields.io/badge/R2DBC-Reactive-blue?style=for-the-badge)
 
+**Frontend (basics)**
+
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+
 **DevOps & Tools**
+
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![GitLab](https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)
 ![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
 ![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)
 
 **Architecture & Testing**
+
 ![Hexagonal](https://img.shields.io/badge/Hexagonal-Architecture-purple?style=for-the-badge)
 ![DDD](https://img.shields.io/badge/DDD-Domain_Driven_Design-blueviolet?style=for-the-badge)
 ![JUnit5](https://img.shields.io/badge/JUnit-5-25A162?style=for-the-badge&logo=junit5&logoColor=white)
@@ -78,8 +94,10 @@ Production-ready inventory management system.
 
 ---
 
-### 📫 Contact
+### 📫 Get in touch
 
 - 📍 Barcelona, Spain
 - 💼 [LinkedIn](https://www.linkedin.com/in/estherariasvalor)
 - 📧 eariasvalor@gmail.com
+
+🌐 Languages: Spanish (native) · Catalan (native) · English (C2) · Russian (C2)
