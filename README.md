@@ -3,7 +3,7 @@
 
 ### Backend Software Engineer | Java & Spring Boot | Software Architecture
 
-I'm a Backend Software Engineer, focused on building reliable, maintainable and well-designed software.
+I'm a Backend Software Engineer focused on building reliable, maintainable and well-designed software.
 
 My main expertise lies in the Java and Spring ecosystem, with a particular interest in software architecture, domain modelling and complex business logic.
 
