@@ -1,103 +1,117 @@
+
 # Hi, I'm Esther! 👋
-### Java Backend Developer | Spring Boot & WebFlux | Hexagonal Architecture | Docker
 
-I am a Backend Developer specializing in building **scalable APIs** and **clean architectures**. My focus is on software robustness by implementing **Hexagonal Architecture**, **DDD** principles, and advanced design patterns.
+### Backend Software Engineer | Java & Spring Boot | Software Architecture
 
-I master the **Spring Boot** ecosystem (both MVC and **Reactive WebFlux**), SQL/NoSQL database management, and I ensure code quality through **TDD** and **Testcontainers**. I aim to bring technical expertise and architectural rigor to agile development teams.
+I'm a Backend Software Engineer at **Giesecke+Devrient (G+D)**, focused on building reliable, maintainable and well-designed software.
+
+My main expertise lies in the Java and Spring ecosystem, with a particular interest in software architecture, domain modelling and complex business logic.
+
+I value clean, testable code, incremental refactoring and collaborative engineering practices. I'm particularly interested in solving complex technical problems and improving the design and maintainability of existing systems.
 
 ---
 
-### 🛠️ Tech Stack
+### 🛠️ Technical Stack
 
-El problema es que estás mezclando dos estilos: style=for-the-badge (los grandes) y style=flat-square (los pequeños). Hay que unificarlos todos al mismo. Aquí tienes el bloque corregido, todo en for-the-badge, y de paso he limpiado los duplicados (en "Architecture & Testing" se te habían colado otra vez Docker, Kubernetes, Maven, etc.):
-markdown**Core & Frameworks**
+**Backend**
 
 ![Java](https://img.shields.io/badge/Java-21-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-3-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
-![Spring WebFlux](https://img.shields.io/badge/Spring-WebFlux-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
-![Spring Security](https://img.shields.io/badge/Spring-Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white)
-![Gin](https://img.shields.io/badge/Gin-008ECF?style=for-the-badge&logo=gin&logoColor=white)
-![GORM](https://img.shields.io/badge/GORM-00ADD8?style=for-the-badge&logo=go&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![Spring WebFlux](https://img.shields.io/badge/Spring_WebFlux-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
+![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white)
+
+**Architecture & Software Quality**
+
+![Hexagonal Architecture](https://img.shields.io/badge/Hexagonal_Architecture-7952B3?style=for-the-badge)
+![DDD](https://img.shields.io/badge/Domain_Driven_Design-7952B3?style=for-the-badge)
+![TDD](https://img.shields.io/badge/TDD-7952B3?style=for-the-badge)
+![JUnit5](https://img.shields.io/badge/JUnit_5-25A162?style=for-the-badge&logo=junit5&logoColor=white)
+![Mockito](https://img.shields.io/badge/Mockito-25A162?style=for-the-badge)
+![Testcontainers](https://img.shields.io/badge/Testcontainers-2496ED?style=for-the-badge)
 
 **Data & Persistence**
 
-![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4ea94b?style=for-the-badge&logo=mongodb&logoColor=white)
-![R2DBC](https://img.shields.io/badge/R2DBC-Reactive-blue?style=for-the-badge)
+![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
+![Flyway](https://img.shields.io/badge/Flyway-CC0200?style=for-the-badge&logo=flyway&logoColor=white)
 
-**Frontend (basics)**
-
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-
-**DevOps & Tools**
+**Infrastructure & CI/CD**
 
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 ![GitLab](https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)
 ![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
-![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)
 
-**Architecture & Testing**
+**Additional Experience**
 
-![Hexagonal](https://img.shields.io/badge/Hexagonal-Architecture-purple?style=for-the-badge)
-![DDD](https://img.shields.io/badge/DDD-Domain_Driven_Design-blueviolet?style=for-the-badge)
-![JUnit5](https://img.shields.io/badge/JUnit-5-25A162?style=for-the-badge&logo=junit5&logoColor=white)
-![Testcontainers](https://img.shields.io/badge/Testcontainers-Available-grey?style=for-the-badge&logo=testcontainers)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 
 ---
 
-### 🚀 Featured Projects
+### 🚀 Selected Projects
 
-### 📚 Tutor App — AI Language Learning Platform *(in progress)*
-*Full Stack Developer*
-Educational platform where children practice language skills through **AI-guided tutoring conversations**, quizzes, and interactive exercises, while parents manage content and monitor progress.
+#### 🌱 EcoHuerto Montgó — E-commerce Platform
 
-- **Architecture:** Modular monolith using **Hexagonal Architecture** and **DDD** with five bounded contexts (Users, Content, Tutor, Learning, Progress).
-- **AI Integration:** Claude-powered tutoring conversations and AI-generated quiz content through dedicated domain ports.
-- **Event-Driven:** Learning and Tutor contexts publish domain events consumed by **Progress projections** for analytics.
-- **Clean Domain Model:** Aggregates isolated per bounded context with cross-context communication via **shared IDs and domain events**.
-- **Tech:** Java, Spring Boot, PostgreSQL, Claude API, JWT, Testcontainers.
+A deployed full-stack e-commerce application for a fresh agricultural produce business, covering product catalogue management, customer accounts, order processing and automated notifications.
 
-#### 🏙️ [City Fix - Urban Incident Platform]
-*Full Stack Java Developer*
-Comprehensive platform for managing and visualizing geolocated urban incidents.
-- **Architecture:** Designed REST API using **Hexagonal Architecture**, fully decoupling business logic from infrastructure.
-- **DDD:** Applied Value Objects and the State pattern to bulletproof the business flow.
-- **Security:** Robust implementation with Spring Security (**JWT**) and auditing via **Domain Events**.
-- **Quality:** Rigorous TDD and integration testing with **Testcontainers**.
-- **Tech:** Java 21, Spring Boot, MySQL, Docker, Leaflet.js.
+**Engineering highlights:**
 
-#### ♠️ [Blackjack API - Reactive System](https://github.com/eariasvalor/spring-webflux-blackjack)
-*Java Backend Developer*
-Reactive REST API for real-time game management, designed for high concurrency.
-- **Reactive:** **Non-Blocking** endpoints using **Spring WebFlux** and Project Reactor.
-- **Polyglot Persistence:** Hybrid approach using **MongoDB** (Reactive) for game state and **MySQL** (R2DBC) for player data.
-- **CI/CD:** Automated pipeline with **GitHub Actions** for testing and continuous deployment.
-- **Tech:** Java 21, WebFlux, R2DBC, MongoDB, Docker.
+- Hexagonal Architecture with infrastructure-independent domain models.
+- Order lifecycle modelling and business rule enforcement.
+- Event-driven WhatsApp notifications with interchangeable providers (Twilio and Meta Graph API).
+- Automated retry mechanisms for failed notifications.
+- Database versioning and migrations with Flyway.
+- JWT authentication and role-based access control.
+- Cloudinary integration for media management.
+- Multilingual Angular frontend with automated CI/CD deployment.
 
-#### 🍎 [Fruit API - Microservice Stock](https://github.com/eariasvalor/04.02-Level3-spring-boot-mongodb-fruit-orders)
-*Backend Developer*
-Production-ready inventory management system.
-- **Infrastructure:** Container orchestration with **Docker Compose**.
-- **Core:** Spring Data JPA with 1:N relationships and global exception handling.
+**Stack:** Java 21, Spring Boot, PostgreSQL, Angular 21, TypeScript, Docker, Flyway, Railway.
+
+[Live application](https://ecohuertomontgo.com) · [Backend repository](https://github.com/eariasvalor/EcoHuerto) · [Frontend repository](https://github.com/eariasvalor/EcoHuerto--front)
 
 ---
 
-### 📈 GitHub Stats
+#### 🏙️ CityFixes — Urban Issue Management Platform
 
-![Estadísticas](http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=eariasvalor&theme=tokyonight)
+A platform for reporting, tracking and managing geolocated urban infrastructure issues, connecting citizens with local authorities.
+
+**Engineering highlights:**
+
+- Hexagonal Architecture with isolated domain logic.
+- Native PostgreSQL spatial queries for location-based searches.
+- Finite State Machine for issue lifecycle management.
+- Stateless JWT authentication and role-based authorization.
+- Integration testing against containerized PostgreSQL using Testcontainers.
+- Dockerized backend and OpenAPI documentation.
+
+**Stack:** Java 21, Spring Boot, PostgreSQL, JUnit 5, Mockito, Testcontainers, Docker.
+
+[Backend repository](https://github.com/eariasvalor/citifix)
 
 ---
 
-### 📫 Get in touch
+### Engineering Interests
 
-- 📍 Barcelona, Spain
-- 💼 [LinkedIn](https://www.linkedin.com/in/estherariasvalor)
-- 📧 eariasvalor@gmail.com
+- Software architecture and evolutionary design.
+- Domain modelling and complex business logic.
+- Distributed and event-driven systems.
+- Refactoring and technical debt management.
+- Automated testing and software reliability.
+- Collaborative engineering and continuous improvement.
 
-🌐 Languages: Spanish (native) · Catalan (native) · English (C2) · Russian (C2)
+---
+
+### 📫 Let's Connect
+
+📍 Barcelona, Spain
+
+💼 [LinkedIn](https://www.linkedin.com/in/estherariasvalor)
+
+📧 [Email](mailto:eariasvalor@gmail.com)
+
+🌐 Spanish & Catalan (native) · English (C2) · Russian (C2)
